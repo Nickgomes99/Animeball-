@@ -1,0 +1,60 @@
+/* Custom styles for the Animeball project */
+
+/* Body styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa; /* Light background for better contrast */
+}
+
+/* Navbar styles */
+#Navbar {
+    background-color: #343a40; /* Dark background for navbar */
+}
+
+.nav-link {
+    color: #ffffff; /* White text for navbar links */
+}
+
+.nav-link:hover {
+    color: #ffc107; /* Gold color on hover */
+}
+
+/* Hero section styles */
+#hero-font {
+    font-size: 2.5rem; /* Larger font size for hero text */
+    color: #212529; /* Dark text color */
+    margin-top: 20px; /* Margin for spacing */
+}
+
+/* Carousel styles */
+.carousel-item img {
+    max-height: 500px; /* Limit the height of carousel images */
+    object-fit: cover; /* Cover the area without distortion */
+}
+
+/* Footer styles */
+#footer {
+    background-color: #343a40; /* Dark background for footer */
+    color: #ffffff; /* White text for footer */
+    padding: 20px 0; /* Padding for spacing */
+}
+
+.social-links ul {
+    list-style-type: none; /* Remove default list styling */
+    padding: 0; /* Remove padding */
+}
+
+.social-links li {
+    display: inline; /* Display list items inline */
+    margin: 0 10px; /* Margin for spacing */
+}
+
+/* Modal styles */
+.modal-header {
+    background-color: #007bff; /* Blue background for modal header */
+    color: #ffffff; /* White text for modal header */
+}
+
+.modal-footer {
+    justify-content: space-between; /* Space between buttons in footer */
+}
